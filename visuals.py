@@ -2,6 +2,8 @@ import os
 import platform
 import time
 
+player_name = ""
+
 
 def clear_screen():
     if platform.system() == "Windows":
@@ -9,32 +11,24 @@ def clear_screen():
     else:
         os.system("clear")
 
-
-
-
-def print_opening():
-    answer = input("Do you want to play a game? ")
-    timer = 0
-    if answer.lower() == "no":
-        print("Smart Choice")
-        time.sleep(3)
-        clear_screen()
-
-    elif answer.lower() == "yes":
-        clear_screen
-        game_screen()
-
-    else:
-        print("Yes or No!")
-        time.sleep(3)
-        clear_screen()
-        print_opening()
-
+def print_line():
+     print("========================================================================================")
 
 def game_screen_menu():
-    print("========================================================================================")
+    print_line()
     print("============================== Welcome To Russian Roulette =============================")
-    print("========================================================================================\n\n\n\n\n\n\n")
+    print_line()
+    print("\n\n\n\n\n\n\n\n")
 
-    
+def game_screen_update(player_name, opponent_name):
+    print_line()
+    print("============================== Welcome To Russian Roulette =============================")
+    print_line()
+    print(f"                 {player_name} ----------------------VS--------------------- {opponent_name}   ")
+    print("\n\n\n\n\n\n\n")
+# Next adding in player models 
 
+
+
+#below is my test of the visual assets
+# game_screen_update("David", "George")
